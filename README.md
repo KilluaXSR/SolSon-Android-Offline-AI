@@ -148,6 +148,22 @@ The successful APK build and basic app operation are real project milestones, bu
 - **SolSon AI 1.2.0:** https://github.com/KilluaXSR/SolSon_1.2.0
 - **Legacy SolSon AI 1.0.0:** https://github.com/KilluaXSR/SolSonAi
 
+SolSon
+
+SolSon is an open-source offline AI assistant for Android, designed to run local Large Language Models (LLMs) directly on your device.
+
+Key Features
+
+- Fully local AI inference without requiring an account.
+- GGUF model support.
+- Powered by llama.cpp.
+- Optimized for low-resource Android devices.
+- Privacy-focused architecture.
+- Arabic and English support.
+- Optional online features such as web search.
+
+Keywords: Android Offline AI, Local LLM, Android AI Assistant, GGUF, llama.cpp, On-Device AI, Private AI, Lightweight AI Models.
+
 ---
 
 SolSon AI is an experimental software project. Review the source, dependency licenses, model licenses, and verification status before using it for important workloads.
